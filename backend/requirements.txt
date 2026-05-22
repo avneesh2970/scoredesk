@@ -1,0 +1,12 @@
+flask
+flask-sqlalchemy
+flask-cors
+python-dotenv
+mysql-connector-python
+psycopg[binary]
+razorpay
+PyJWT
+Werkzeug
+flask-limiter
+pytz
+gunicorn
